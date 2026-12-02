@@ -4,8 +4,8 @@ title: "Semana em Revista dos Packers: Oito Sacks no Lambeau, a Varredura Comple
 seoTitle: "Oito Sacks e Varredura no Lambeau"
 snippet: "Minnesota completou a varredura da temporada no Lambeau: 30 a 10, com oito sacks em Jordan Love no primeiro jogo de Kirk Cousins de volta ao time. Os Packers estão 6-4, em último na NFC North, e a semana de folga raramente chegou em hora tão boa."
 image: {
-    src: "christian-watson.jpg",
-    alt: "Christian Watson no Lambeau Field"
+    src: "outsideLambeau.jpeg",
+    alt: "Exterior do Lambeau Field"
 }
 publishDate: "2026-11-18 09:00"
 author: "Cory Trimm"
@@ -97,7 +97,6 @@ Uma semana para curar, uma semana para consertar a proteção, e depois o trecho
 
 ---
 
-*Foto da capa: Christian Watson no Lambeau Field. Foto de [Joe Glorioso / All-Pro Reels](https://commons.wikimedia.org/wiki/File:Christian_Watson_-_2025_Commanders_at_Packers.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons.*
 
 ### Fontes
 

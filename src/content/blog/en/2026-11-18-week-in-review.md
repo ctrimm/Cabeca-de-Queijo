@@ -4,8 +4,8 @@ title: "Packers Week in Review: Eight Sacks at Lambeau, a Season Sweep, and Kirk
 seoTitle: "Eight Sacks and a Sweep at Lambeau"
 snippet: "Minnesota finished the season sweep at Lambeau, 30-10, sacking Jordan Love eight times in Kirk Cousins' first start back in purple. The Packers are 6-4, last in the NFC North, and the bye week has rarely arrived at a better time."
 image: {
-    src: "christian-watson.jpg",
-    alt: "Christian Watson at Lambeau Field"
+    src: "outsideLambeau.jpeg",
+    alt: "Lambeau Field exterior"
 }
 publishDate: "2026-11-18 09:00"
 author: "Cory Trimm"
@@ -97,7 +97,6 @@ A week to heal, a week to fix the protection, and then the hardest stretch of th
 
 ---
 
-*Cover photo: Christian Watson at Lambeau Field. Photo by [Joe Glorioso / All-Pro Reels](https://commons.wikimedia.org/wiki/File:Christian_Watson_-_2025_Commanders_at_Packers.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons.*
 
 ### Sources
 
