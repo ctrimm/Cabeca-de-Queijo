@@ -4,8 +4,8 @@ title: "Semana em Revista dos Packers: Apagão Depois do Intervalo, a Estreia de
 seoTitle: "Apagão no Segundo Tempo, Parsons Estreia"
 snippet: "Os Packers empataram com os Rams por 13 a 13 no intervalo em SoFi, e depois ganharam 55 jardas e não marcaram nada: derrota por 26 a 13. Micah Parsons estreou com um sack, Christian Watson saiu com uma concussão e segue no protocolo, e Josh Jacobs deve voltar contra New Orleans. Chicago lidera a divisão com 9-2; Green Bay está 6-5, três jogos atrás, fora da zona de playoffs."
 image: {
-    src: "micah-parsons.jpg",
-    alt: "Micah Parsons com a camisa dos Packers"
+    src: "jordan-love-lambeau.jpg",
+    alt: "Jordan Love no Lambeau Field"
 }
 publishDate: "2026-12-02 09:00"
 author: "Cory Trimm"
@@ -85,7 +85,7 @@ Uma estreia 49 semanas em construção, um segundo tempo para esquecer, e seis j
 
 ---
 
-*Foto de capa: Micah Parsons no Lambeau Field. Foto de [Joe Glorioso / All-Pro Reels](https://commons.wikimedia.org/wiki/File:Micah_Parsons_Packers_2025.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons.*
+*Foto de capa: Jordan Love no Lambeau Field. Foto de [Joe Glorioso / All-Pro Reels](https://commons.wikimedia.org/wiki/File:2025_Commanders_at_Packers_95.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons.*
 
 ### Sources
 

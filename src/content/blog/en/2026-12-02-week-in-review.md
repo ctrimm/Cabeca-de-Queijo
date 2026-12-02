@@ -4,8 +4,8 @@ title: "Packers Week in Review: Shut Out After the Break, Parsons' Debut Sack, a
 seoTitle: "Second-Half Collapse, Parsons Debuts"
 snippet: "The Packers tied the Rams 13-13 at halftime in SoFi, then gained 55 yards and scored nothing after the break in a 26-13 loss. Micah Parsons debuted with a sack, Christian Watson left with a concussion and is still in the protocol, and Josh Jacobs is likely back for New Orleans. Chicago leads the North at 9-2; Green Bay is 6-5, three back, and out of the playoff field."
 image: {
-    src: "micah-parsons.jpg",
-    alt: "Micah Parsons in a Packers uniform"
+    src: "jordan-love-lambeau.jpg",
+    alt: "Jordan Love at Lambeau Field"
 }
 publishDate: "2026-12-02 09:00"
 author: "Cory Trimm"
@@ -85,7 +85,7 @@ A debut 49 weeks in the making, a second half to forget, and six games that are 
 
 ---
 
-*Cover photo: Micah Parsons at Lambeau Field. Photo by [Joe Glorioso / All-Pro Reels](https://commons.wikimedia.org/wiki/File:Micah_Parsons_Packers_2025.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons.*
+*Cover photo: Jordan Love at Lambeau Field. Photo by [Joe Glorioso / All-Pro Reels](https://commons.wikimedia.org/wiki/File:2025_Commanders_at_Packers_95.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons.*
 
 ### Sources
 
