@@ -59,7 +59,7 @@ Green Bay venceu no domingo. E todos os outros da divisão também. **Chicago ba
 
 Este é o jogo para o qual o enquadramento de "temporada de jogo a jogo" foi feito, de novo, e mais difícil: um time de 10-2, em horário nobre, em Lambeau, contra uma defesa contra a corrida que acabou de ceder 246 jardas. Vencendo, os Packers vão a 8-5 para a Semana 15 contra os Dolphins com a cavalaria — Jacobs, Franklin e um Watson liberado — de volta e uma vitória de impacto no bolso. Perdendo, a conversa deixa de ser sobre playoffs.
 
-Duas coisas para conferir de novo na quarta-feira, quando os dois times publicarem os primeiros boletins de lesões: **Matthew Golden** torceu o tornozelo no gramado do Superdome num passe derrubado na end zone, e **Kevin Zeitler** (costas/tornozelo) foi o único Packer questionável que não jogou no domingo. O center **Sean Rhyan** também saiu brevemente no início do jogo com uma lesão no tornozelo antes de voltar. Este post mantém essas ressalvas até o boletim de quarta-feira.
+O primeiro boletim de lesões de quarta-feira resolveu as ressalvas: **Matthew Golden** (tornozelo) treinou de forma limitada, mas Matt LaFleur disse que ele está "bem" e deve enfrentar Buffalo; **Kevin Zeitler** (costas/tornozelo) treinou normalmente; e o center **Sean Rhyan** nem apareceu no boletim. A preocupação nova é o guard **Aaron Banks**, que machucou o cotovelo no terceiro quarto em New Orleans e não treinou na quarta-feira (cotovelo/ombro) — LaFleur não o descartou. **Josh Jacobs** (dedo/tornozelo) e **Christian Watson** (costela) treinaram de forma limitada.
 
 Um segundo tempo para lembrar, dois recebedores com mais de 1.000 jardas, e cinco jogos que são todos, agora, temporadas de jogo a jogo.
 
@@ -78,6 +78,7 @@ Um segundo tempo para lembrar, dois recebedores com mais de 1.000 jardas, e cinc
 ### Fontes
 
 - [Packers defeat Saints, 33-20 — Packers.com](https://www.packers.com/news/packers-saints-in-game-updates-week-13-2026)
+- [Packers-Bills Injury Report, Dec. 9, 2026 — Packers.com](https://www.packers.com/news/packers-bills-injury-report-dec-9-2026)
 - [Packers-Saints box score — Milwaukee Journal Sentinel](https://www.jsonline.com/story/sports/nfl/packers/2026/12/06/packers-vs-saints-live-updates-score-highlights--live/93099557007/)
 - [Jordan Love, Packers Go Marching Into New Orleans to Beat Saints — Sports Illustrated](https://www.si.com/nfl/packers/onsi/jordan-love-packers-go-marching-into-new-orleans-to-beat-saints)
 - [Snaps, Studs, Duds and Key Stats From Packers' Win Over Saints — Sports Illustrated](https://www.si.com/nfl/packers/onsi/snaps-studs-duds-and-key-stats-from-packers-win-over-saints)
