@@ -59,7 +59,7 @@ Green Bay won on Sunday. So did everyone else in the North. **Chicago beat Jacks
 
 This is the game the "one-game season" framing was made for, again, and harder: a 10-2 team, in primetime, at Lambeau, against a run defense that just gave up 246 yards. Win it, and the Packers are 8-5 going into Week 15 against the Dolphins with the cavalry — Jacobs, Franklin, and a cleared Watson — all back on the field and a statement win in hand. Lose it, and the conversation stops being about the playoffs at all.
 
-Two things to re-check on Wednesday, when both teams publish their first injury reports: **Matthew Golden** twisted his ankle in the Superdome turf on a dropped end-zone pass and **Kevin Zeitler** (back/ankle) was the only questionable Packer who did not play on Sunday. Center **Sean Rhyan** also left the opening series briefly with an ankle injury before returning. This post keeps those hedged until Wednesday's report.
+Wednesday's first injury report resolved the hedges: **Matthew Golden** (ankle) was limited in practice, but Matt LaFleur said he is "doing fine" and on track to face Buffalo; **Kevin Zeitler** (back/ankle) practiced in full; and center **Sean Rhyan** was not on the report at all. The new concern is guard **Aaron Banks**, who hurt his elbow in the third quarter in New Orleans and did not practice Wednesday (elbow/shoulder) — LaFleur would not rule him out. **Josh Jacobs** (finger/ankle) and **Christian Watson** (rib) were both limited.
 
 A second half to remember, two receivers over 1,000 yards, and five games that are all, now, one-game seasons.
 
@@ -78,6 +78,7 @@ A second half to remember, two receivers over 1,000 yards, and five games that a
 ### Sources
 
 - [Packers defeat Saints, 33-20 — Packers.com](https://www.packers.com/news/packers-saints-in-game-updates-week-13-2026)
+- [Packers-Bills Injury Report, Dec. 9, 2026 — Packers.com](https://www.packers.com/news/packers-bills-injury-report-dec-9-2026)
 - [Packers-Saints box score — Milwaukee Journal Sentinel](https://www.jsonline.com/story/sports/nfl/packers/2026/12/06/packers-vs-saints-live-updates-score-highlights--live/93099557007/)
 - [Jordan Love, Packers Go Marching Into New Orleans to Beat Saints — Sports Illustrated](https://www.si.com/nfl/packers/onsi/jordan-love-packers-go-marching-into-new-orleans-to-beat-saints)
 - [Snaps, Studs, Duds and Key Stats From Packers' Win Over Saints — Sports Illustrated](https://www.si.com/nfl/packers/onsi/snaps-studs-duds-and-key-stats-from-packers-win-over-saints)
